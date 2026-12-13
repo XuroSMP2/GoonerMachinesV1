@@ -4,3 +4,16 @@ main: de.goonermachines.GoonerMachinesV1
 api-version: '1.21'
 author: GoonerMachines
 description: Erhoeht die Geschwindigkeit von Hoppern und Autocraftern.
+commands:
+  gm:
+    description: GoonerMachines Admin-Commands
+    usage: /gm <help|reload|hopper|crafter|info>
+    aliases: [goonermachines]
+    permission: goonermachines.admin
+permissions:
+  goonermachines.admin:
+    description: Erlaubt alle GoonerMachines-Admin-Commands.
+    default: op
+  goonermachines.use:
+    description: Permission-Knoten für die Nutzung der Maschinenfunktionen.
+    default: true
