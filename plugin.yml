@@ -1,0 +1,6 @@
+name: GoonerMachinesV1
+version: 1.0.0
+main: de.goonermachines.GoonerMachinesV1
+api-version: '1.21'
+author: GoonerMachines
+description: Erhoeht die Geschwindigkeit von Hoppern und Autocraftern.
