@@ -1,9 +1,7 @@
-# Hopper-Cooldown in Ticks: 1 = sehr schnell, 8 = schneller als Vanilla (8 Ticks).
-# 0 kann je nach Server-/Minecraft-Version zu unerwuenscht hoher Last fuehren.
+# Hopper-Cooldown in Ticks: 1 = sehr schnell, 8 = Vanilla-Tempo.
 hopper:
   cooldown-ticks: 1
 
-# Verbleibende Crafting-Ticks des Crafters werden beim Start des Craft-Vorgangs reduziert.
-# 0 = sofortiger Abschluss des Crafting-Zustands.
+# Crafter-Crafting-Ticks: 0 = sofortiger Abschluss des Crafting-Zustands.
 autocrafter:
   crafting-ticks: 0
